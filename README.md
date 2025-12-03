@@ -4,16 +4,16 @@
 
 <p align="left">
   <a href="https://github.com/SenZmaKi/Senpwai">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SenZmaKi&repo=Senpwai&theme=radical" alt="Senpwai repo" />
+    <img src="https://github-readme-stats-bice-iota-93.vercel.app/api/pin/?username=SenZmaKi&repo=Senpwai&theme=radical" alt="Senpwai repo" />
   </a>
   <a href="https://github.com/SenZmaKi/Sengpt">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SenZmaKi&repo=Sengpt&theme=radical" alt="Sengpt repo" />
+    <img src="https://github-readme-stats-bice-iota-93.vercel.app/api/pin/?username=SenZmaKi&repo=Sengpt&theme=radical" alt="Sengpt repo" />
   </a>
     <a href="https://github.com/SenZmaKi/Kenyare">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SenZmaKi&repo=Kenyare&theme=radical" alt="Kenyare repo" />
+    <img src="https://github-readme-stats-bice-iota-93.vercel.app/api/pin/?username=SenZmaKi&repo=Kenyare&theme=radical" alt="Kenyare repo" />
   </a>
   <a href="https://github.com/SenZmaKi/Sengpt">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SenZmaKi&repo=Sentorr&theme=radical" alt="Sentorr repo" />
+    <img src="https://github-readme-stats-bice-iota-93.vercel.app/api/pin/?username=SenZmaKi&repo=Sentorr&theme=radical" alt="Sentorr repo" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=SenZmaKi&show_icons=true&theme=radical&hide_rank=false&hide=prs&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-bice-iota-93.vercel.app/api?username=SenZmaKi&show_icons=true&theme=radical&hide_rank=false&hide=prs&count_private=true" alt="GitHub Stats" />
 </p>
 
 ---
@@ -32,7 +32,7 @@
 <h2 align="left">💻 Languages I Mostly Use</h2>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SenZmaKi&layout=compact&hide=Jupyter%20Notebook,css,html&count_private=true&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats-bice-iota-93.vercel.app/api/top-langs/?username=SenZmaKi&layout=compact&hide=Jupyter%20Notebook,css,html&count_private=true&theme=radical" alt="Top Languages" />
 </p>
 
 <h2 align="left">🧰 Technologies I'm into</h2>
