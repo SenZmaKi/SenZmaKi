@@ -12,7 +12,7 @@
     <a href="https://github.com/SenZmaKi/Kenyare">
     <img src="https://github-readme-stats-bice-iota-93.vercel.app/api/pin/?username=SenZmaKi&repo=Kenyare&theme=radical" alt="Kenyare repo" />
   </a>
-  <a href="https://github.com/SenZmaKi/Sengpt">
+  <a href="https://github.com/SenZmaKi/Sentorr">
     <img src="https://github-readme-stats-bice-iota-93.vercel.app/api/pin/?username=SenZmaKi&repo=Sentorr&theme=radical" alt="Sentorr repo" />
   </a>
 </p>
