@@ -1,6 +1,6 @@
 <h1 align="left">Konnichiwa 🍜</h1>
 
-<h2 align="left">🚀 Featured Projects</h2>
+<h2 align="left">Featured Projects</h2>
 
 <p align="left">
   <a href="https://github.com/SenZmaKi/Senpwai">
@@ -19,7 +19,7 @@
 
 ---
 
-<h2 align="left">📊 GitHub Stats</h2>
+<h2 align="left">GitHub Stats</h2>
 
 
 
@@ -29,13 +29,13 @@
 
 ---
 
-<h2 align="left">💻 Languages I Mostly Use</h2>
+<h2 align="left">Languages I Mostly Use</h2>
 
 <p align="left">
   <img src="https://github-readme-stats-bice-iota-93.vercel.app/api/top-langs/?username=SenZmaKi&layout=compact&hide=Jupyter%20Notebook,css,html&count_private=true&theme=radical" alt="Top Languages" />
 </p>
 
-<h2 align="left">🧰 Technologies I'm into</h2>
+<h2 align="left">Technologies I'm into</h2>
 
 <p align="left">
   <a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=python" alt="Python" /></a>&nbsp;
